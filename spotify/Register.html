@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    
+    
+    <style>
+
+        html{
+            /* background-color: black; */
+            /* background-image: linear-gradient(to right,black,green,black); */
+            background-image: linear-gradient(to right,green,black,green);
+        }
+        .register-container{
+            /* background-color: #1ED660; */
+            /* background-image: linear-gradient(green,black); */
+            background-color: #1C392F;
+            width: 450px;
+            height: 680px;
+            margin: auto;
+            display: block;
+            padding-top: 50px;
+            box-shadow: 10px 10px 15px black;
+        }
+        .heading{
+            display: flex;
+        }
+        .spotify-logo i{
+            font-size: 4rem;
+            /* border: 2px solid black; */
+            /* margin-top: -10px; */
+            color: #22DB66;
+            position: relative;
+            width: 30px;
+            bottom: 40px;
+            padding-top: 9px;
+            padding-left: 50px;
+            margin-left: 80px;
+            
+
+        }
+        /* .spotify-logo i{
+            padding: 0;
+        } */
+        
+        .heading h2{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 70px;
+            color: #22DB66;
+            font-size: 3rem;
+            padding-left: 40px;
+        }
+         .icon{
+            /* border: 2px solid black; */
+            /* background-color: lightgreen; */
+            background-color: #0F4D2D;
+            border-radius: 50%;
+            width: 25%;
+            height: 13%;
+            color: white;
+            text-align: center;
+            margin: auto;
+            padding-top: 25px;
+            font-size: 3rem;
+            /* margin-top: 20%; */
+            position: relative;
+            bottom: 70px;
+            /* box-shadow: red; */
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        /* .icon fa-camera{ */
+            /* background-color: white; */
+            /* padding: 40px; */
+            /* text-align: center; */
+            /* font-size: 3rem; */
+
+        /* }   */
+
+        .content-container{
+            /* border: 2px solid black; */
+            position: relative;
+            bottom: 45px;
+            padding-left: 30px;
+            /* border-bottom: 1px solid rgb(255, 255, 255.0.5); */
+            /* border-bottom: 1px solid white; */
+            /* margin-bottom: 10px; */
+            text-decoration: none;
+            /* color: white; */
+            margin-top: 20px;
+        }
+        .content-container input{
+            /* background-color: green; */
+            margin-left: 10px;
+            padding: 3px;
+            /* padding-bottom: 10px; */
+            /* margin-bottom: 20px; */
+            border: none;
+            outline: none;
+            width: 90%;
+            margin-bottom: 10px;
+            background: none;
+            border-bottom: 1px solid rgb(255, 255, 255,0.5);
+            /* border-bottom: 1px solid white; */
+            /* color: white; */
+            /* border: 2px solid black; */
+            /* text-decoration: underline; */
+            
+        }
+        /* .content-container content input{ */
+            /* border: none;
+            outline: none;
+            border-bottom: 1px solid rgb(255, 255, 255.0.5);
+            text-decoration: none; */
+            /* color: white; */
+
+        /* } */
+        /* .content-container.content input ::placeholder{
+            color: white;
+            opacity: 1;
+            font-size: 1.6rem;
+        } */
+
+        .content input{
+            font-size: 1.1rem;
+            margin-top: 20px;
+
+        }
+        .content-container .content input {
+            color: white;
+        }
+        .content-container i{
+            font-size: 1rem;
+            color: white;
+        }
+        .button{
+            text-align: center;
+            /* box-shadow: 3px 3px 7px lightgreen; */
+        
+        }
+        .button button{
+            padding: 8px;
+            width: 200px;
+            border-radius: 999px;
+            font-size: 1.2rem;
+            /* background-color: #0F3A26; */
+            background-color: green;
+            color: white;
+            border: none;
+            outline: none;
+            box-shadow: 3px 3px 7px green;
+        }
+        .footer{
+            text-align: center;
+            /* margin-top: px; */
+            /* display: flex; */
+        }
+        .footer p{
+            /* border: 2px solid black; */
+            font-size: 2rem;
+            color: white;
+            position: relative;
+            bottom: 35px;
+        }
+        .footer a{
+            /* text-align: center; */
+            font-size: 1.5rem;
+            position: relative;
+            bottom: 60px;
+        }
+    </style>
+</head>
+<body>
+    <form class="register-container">
+
+        <div class="heading"> 
+
+            <div class="spotify-logo">
+                <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+            </div>
+
+            <div>
+                <h2>spotify</h2>
+            </div>
+
+        </div>
+
+        <div class="icon">
+            <!-- <i class="fa-light fa-camera"></i> -->
+            <a href=""><i class="fa-notdog-duo fa-solid fa-camera"></i></a>
+            <!-- <i class="fa-light fa-camera"></i> -->
+        </div>
+
+        <div class="content-container">
+
+            <div class="content" >
+
+                <i class="fa-slab-press fa-regular fa-user"></i>
+                <input type="text" placeholder="User name" required>
+
+            </div>
+
+            <div class="content">
+
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+
+            </div>
+
+            <div class="content">
+
+                <i class="fa-solid fa-key"></i>
+                <input type="password" placeholder="Password" required>
+
+            </div>
+
+            <div class="content">
+
+                <i class="fa-solid fa-cake-candles"></i>
+                <input type="text" placeholder="Birthday" required>
+
+            </div>
+
+            <div class="content">
+
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" placeholder="PhoneNumber" required maxlength="10">
+
+            </div>
+
+        </div>
+
+        <div class="button">
+            <button>
+            <a href="go_to_login.html">
+                
+                    Get Started!
+               
+            </a>
+             </button>
+        </div>
+
+        <div class="footer">
+            <div>
+            <p>or</p>
+            </div>
+            <div>
+            <a href="Login.html">Log IN</a>
+            </div>
+        </div>
+
+
+
+
+
+
+    </form>
+</body>
+</html>

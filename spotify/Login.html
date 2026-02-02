@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        html{
+            /* background-color: black; */
+            /* background-image: linear-gradient(to right,black,green,black); */
+            background-image: linear-gradient(to right,green,black,green);
+        }
+        .login-container{
+            /* background-color: #1ED660; */
+            background-image: linear-gradient(green,black);
+            width: 450px;
+            height: 650px;
+            margin: auto;
+            display: block;
+            box-shadow: 10px 10px 15px black;
+        }
+        .spotify-logo i{
+            padding-top: 15%;
+            padding-left: 42%;
+            font-size: 4rem;
+        
+        }
+
+        /* .spotify-logo img{ */
+            /* border: 2px solid black; */
+            /* padding-top: 15%;
+            padding-left: 32%;
+            font-size: 4rem;
+            width: 30%;
+            height: 30%; */
+            /* padding-bottom: 0; */
+            
+        /* } */
+        h2{
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        h2{
+            /* margin-top: 15px; */
+            color: white;
+            
+        }
+        span{
+            color: white;
+            font-size: 1.2rem;
+        }
+        .label-one{
+            margin-top: 40px ;
+            padding-left: 10%;
+            padding-bottom: 15px;
+            color: white;
+            margin-bottom: 10px;
+        }
+        .input-one{
+            padding-top: 7px;
+            /* padding: 10px; */
+            /* box-shadow: 2px 3px 3px black; */
+        }
+        .input-one input{
+            padding: 9px;
+            border-radius: 7px;
+            width: 350px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: black;
+            border: none;
+            outline: none;
+        }
+        .label-two{
+            padding-left: 10%;
+            padding-bottom: 15px;
+            color: white;
+        }
+        .input-two{
+             padding-top: 7px;
+        }
+        .input-two input{
+            padding: 9px;
+            border-radius: 7px;
+            width: 350px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: black;
+            border: none;
+            outline: none;
+        }
+        .forget{
+            text-align: right;
+            padding-right: 45px;
+            margin-bottom: 25px;
+            
+        }
+        .forget a{
+            text-decoration: none;
+            color: green;
+        }
+        .login-button{
+            text-align: center;
+           
+           
+
+        }
+        .login-button button{
+            border-radius: 999px;
+            padding: 10px;
+            width: 180px;
+            background-color: green;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            outline: none;
+            /* box-shadow: lightgreen; */
+        
+        }
+        .login-button button a{
+            text-decoration: none;
+            color: black;
+            
+        }
+        .content{
+            text-align: center;
+            color: white;
+            margin-top: 15px;
+
+        }
+        .icons{
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+        .content .icons .google{
+            border-radius: 50%;
+            width: 5%;
+            height: 5%;
+            padding: 5px;
+            background-color: #AFE7CE;
+            color: black;
+            font-size: 1.2rem;
+        }
+        .content .icons .facebook{
+            border-radius: 50%;
+            width: 5%;
+            height: 5%;
+            padding: 5px;
+            background-color: #AFE7CE;
+            color: black;
+            font-size: 1.2rem;
+        }
+        .content .icons .apple{
+            border-radius: 50%;
+            width: 5%;
+            height: 5%;
+            padding: 5px;
+            background-color: #AFE7CE;
+            color: black;
+            font-size: 1.2rem;
+        }
+        .footer{
+            margin-top: 35px;
+            color: green;
+            font-size: 1.3rem;
+            text-align: center;
+            font-size: bold;
+        }
+        .footer a{
+            text-decoration: none;
+            color: green;
+        }
+
+
+
+        
+    </style>
+
+</head>
+
+
+<body>
+    <div class="login-container">
+
+        <div class="spotify-logo">
+            <i class="fa-brands fa-spotify" aria-hidden="true"></i>
+
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuwW8aDcFH0fRXzdlf5ZtFX501X37S-oH07w_2sj1R5MsPFTDNIjOkPUcl_ap22nZOxJk&usqp=CAU" alt=""> -->
+
+            <h2>Never run out of</h2>
+            <h2>stuffs to listen.</h2>
+            
+        </div>
+
+        <div class="label-one">
+            <label for="">Email or Mobile Number <span><sup>*</sup></span></label>
+            <div class="input-one">
+                <input type="email" placeholder="example@example.com">
+            </div>
+        </div>
+
+        <div class="label-two">
+            <label for="">Password <span><sup>*</sup></span></label>
+            <div class="input-two">
+                <input type="password" placeholder="password">
+            </div>
+        </div>
+
+        <div class="forget">
+            <a href="forget.html">forget password?</a>
+        </div>
+
+        <div class="login-button">
+            <a href="end_page.html">
+            <button>
+                Log In
+            </button>
+            </a>
+        </div>
+
+        <div class="content">
+            <p>or continue with</p>
+            <div class="icons">
+                <div class="google">
+                    <i class="fa-brands fa-google"></i>
+                </div>
+                <div class="facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+                <div class="apple">
+                    <i class="fa-brands fa-apple"></i>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="footer">
+            <a href="Register.html">Create an Account</a>
+        </div>
+        
+    
+    </div>
+</body>
+</html>
